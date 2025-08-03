@@ -1,0 +1,54 @@
+player:Shobhan
+map:m1
+	room:b1,Bedroom,There is a large king size bed with a bedside table on either side. One of the bedside tables has a drawer that is half open.,false
+		container:bt1,Bedside Table,A bedside table with an open drawer,false
+		equipment:ok1,Old Key,This is an Old Key - it can be used in the Casino.,true,use_smachine,Slot Machine,tickets,You got triple 7 on the slot machine using the Old Key! Tickets have been added to your inventory.
+		exit:e1,east,A door leading into the Toilet,t1,false
+	room:t1,Toilet,There is a bottle of mouthwash next to the tap of the sink which seems to have something at the bottom of it.,true
+		container:mw1,Mouthwash,A bottle of mouthwash with nothing but liquid inside,false
+		exit:e2,east,A door leading into the Sauna,s1,false
+	room:s1,Sauna,Everything looks fine in here apart from one wonky plank of wood.,true
+		container:wp1,Plank Opening,A little opening behind the wonky wooden plank which has a key laying at the base,true
+		equipment:wk1,Wooden Key,This is an Wooden Key - it can be used in the Meeting Room.,true,use_whiteboard,White Board,money(2),You have presented to the board using the Wooden Key! You got money which can be used to invest into the business.
+		exit:e3,east,A door leading into the Casino,c1,false
+	room:c1,Casino,There is a slot machine that is free to play.,true
+		feature:s2,Slot Machine,Slot Machine that is free to play with the required key and gives you a reward,false
+		item:t2,Tickets,Tickets that have been won at the Casino,true
+		exit:e4,south,A door leading into the hallway,h1,false
+	room:h1,Hallway 1,There is nothing in the hallway apart from the Mona Lisa on the wall and door leading west into the Gaming Room,true
+		exit:e5,west,A door leading into the Kitchen,k1,false
+	room:k1,Kitchen,There is an apron hung up on the wall with a large pocket in the middle.,true
+		container:a1,Apron,An apron which has a pocket that can be searched,false
+		equipment:sk1,Shiny Key,This is an Shiny Key - it can be used in the Launderette.,true,use_wmachine,Washing Machine,t-shirt,You used the Shiny Key to use the washing machine! A clean T-shirt has been added to your inventory.
+		exit:e6,south,A door leading into the hallway,h2,false
+	room:h2,Hallway 2,There is nothing in the hallway apart from a painting of the Titanic on the wall (which is slighty slanted) and door leading west into the Meeting Room,true
+		container:t5,Titanic Painting shelf,A shelf behind the painting of the Titanic which may have an item,true
+		item:s3,Stick,Stick that has been found behind the painting of the Titanic and can be used to make a sword (along with a diamond),true
+		exit:e7,west,A door leading into the Launderette,l1,false
+	room:l1,Launderette,There is a washing machine that is ready to be used.,true
+		feature:wm1,Washing Machine,Washing Machine can be used (only with the required key) to win an item,false
+		item:t3,T-shirt,A clean T-shirt that has been found in the washing machine,true
+		exit:e8,west,A door leading into the hallway,h3,false
+	room:h3,Hallway 3,There is nothing in the hallway apart from a painting of the Statue of Liberty on the wall (which is slighty slanted) and an opening going south,true
+		container:s4,Statue of Liberty Painting shelf,A shelf behind the painting of the Statue of Liberty which may have an item,true
+		item:d1,Diamond,A diamond that has been found behind the painting of the Statue of Liberty and can be used to make a sword (along with a stick),true
+		exit:e9,south,An opening leading to another hallway,h4,false
+	room:h4,Hallway 4, There is nothing in the hallway apart from a painting of the Big Ben on the wall and a door leading east into the Restaurant,true
+		zombie:Fred,What has to be broken before you can use it?,egg,false,What five-letter word becomes shorter when you add two letters to it?,short,false,I am an odd number. Take away a letter and I become even. What number am I?,seven,false 
+		exit:e10,east,A door leading into the Restaurant,r1,false
+	room:r1,Restaurant,All of the tables have candles in the middle apart from one which has a small chest in the middle.,true
+		container:c2,Chest,Chest that can be searched,false
+		equipment:rk1,Rusty Key,This is a Rusty Key - it can be used in the Gaming Room.,true,use_f1machine,F1 simulator,trophy,You have came first in the F1 simulator using the Rusty Key! A trophy has been added to your inventory.
+		exit:e11,east,A door leading into the Pub,p1,false
+	room:p1,Pub,There is a small note saying that the bartender will be back soon and the cash register looks like it hasn't been closed properly.,true
+		container:cr1,Cash Register,Cash Register that can be searched,false
+		item:m3,Money(1),Money which has been found in the cash register. (can be combined with other money),true
+		exit:e12,east,A door leading into the Meeting Room,m1,false
+	room:m1,Meeting Room,There is a board meeting going on and they were waiting for the person hosting the meeting to arrive. As you have arrived before them you will now need to present the slides to the board.,true
+		feature:wb1,White Board,White Board that can be used with the required key,false
+		item:m2,Money(2),Money which can be used to invest into the business. (can be combined with other money),true
+		exit:e13,north,A door leading into the Gaming Room,g1,false
+	room:g1,Gaming Room,There is an F1 simulator that is free to play,true
+		feature:fs1,F1 simulator,F1 simulator that is free to play with the required key and gives you a reward,false
+		item:t4,Trophy,A trophy that has been won by coming first in the F1 simulator,true
+		exit:e14,north,A door leading to a plank to jump of the ship. To be continued...,null,false
